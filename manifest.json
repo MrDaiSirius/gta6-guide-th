@@ -1,0 +1,9 @@
+{
+  "name": "GTA VI Guide TH — คู่มือ & เช็กลิสต์ 100%",
+  "short_name": "GTA VI Guide",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090a10",
+  "theme_color": "#090a10",
+  "lang": "th"
+}
